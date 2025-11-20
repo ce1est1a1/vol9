@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "vol9", "vol9\vol9.csproj", "{E4E663B4-C33F-423F-996A-CFFBA819DF57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tmkv", "tmkv\tmkv.csproj", "{DC1313A1-D3FE-40CE-B8AE-F0F4C8A0B526}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E4E663B4-C33F-423F-996A-CFFBA819DF57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4E663B4-C33F-423F-996A-CFFBA819DF57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4E663B4-C33F-423F-996A-CFFBA819DF57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4E663B4-C33F-423F-996A-CFFBA819DF57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC1313A1-D3FE-40CE-B8AE-F0F4C8A0B526}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC1313A1-D3FE-40CE-B8AE-F0F4C8A0B526}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC1313A1-D3FE-40CE-B8AE-F0F4C8A0B526}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC1313A1-D3FE-40CE-B8AE-F0F4C8A0B526}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {339480C5-3D9D-4755-8730-33628C689F47}
+	EndGlobalSection
+EndGlobal
